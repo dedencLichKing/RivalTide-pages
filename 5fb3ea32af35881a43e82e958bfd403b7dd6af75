@@ -1,0 +1,49 @@
+.github/workflows/pages.yml
+  s_74b1283fc20688::t_67acedef6f45cb 1-38
+index.html
+  s_74b1283fc20688::t_350dd0ee555423 1-17
+manifest.webmanifest
+  s_74b1283fc20688::t_30bd90c1983be6 1-23
+releases/d800db803553efac/THIRD_PARTY.txt
+  s_74b1283fc20688::t_455ba3cfffc439 1-21
+releases/d800db803553efac/game.css
+  s_74b1283fc20688::t_c2deafad9f3263 1
+releases/d800db803553efac/game.js
+  s_74b1283fc20688::t_c9c1d049a248f3 1-3832
+releases/d800db803553efac/index.html
+  s_74b1283fc20688::t_2b4a850a07b267 1-113
+releases/d800db803553efac/media/5158d63917409758.svg
+  s_74b1283fc20688::t_0b9c0f005e0e50 1-9
+releases/d800db803553efac/media/c1af0a8774657821.svg
+  s_74b1283fc20688::t_f2365e1656c6bf 1-6
+releases/d800db803553efac/media/ca54a16775ed5524.svg
+  s_74b1283fc20688::t_c937821c455cc6 1-9
+releases/d800db803553efac/media/e7f70cc9ce442cf1.svg
+  s_74b1283fc20688::t_73b4faadb8aa8d 1-26
+releases/d800db803553efac/release.js
+  s_74b1283fc20688::t_885bea2b8f9f2f 1-22
+releases/d800db803553efac/trailer.html
+  s_74b1283fc20688::t_0ccc312aeb5282 1-3
+sw.js
+  s_74b1283fc20688::t_b907e9834e7f52 1-7
+trailer/index.html
+  s_74b1283fc20688::t_346d9f43701492 1-17
+version.json
+  s_74b1283fc20688::t_21f05357917b6a 1-116
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5fb3ea32af35881a43e82e958bfd403b7dd6af75",
+  "prompts": {},
+  "sessions": {
+    "s_74b1283fc20688": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27f28-bf30-7831-a1b2-50d3aa33b4ba",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "dedencLichKing <28124734+dedencLichKing@users.noreply.github.com>"
+    }
+  }
+}
