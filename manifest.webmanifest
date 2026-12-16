@@ -1,0 +1,23 @@
+{
+  "name": "Rival Tide · 港湾杯足球",
+  "short_name": "港湾杯",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#081629",
+  "theme_color": "#081629",
+  "icons": [
+    {
+      "src": "releases/d800db803553efac/media/57c9c7847a837f8a.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "releases/d800db803553efac/media/355f3af0d1ad1864.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

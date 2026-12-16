@@ -1,0 +1,17 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#081629"><title>港湾杯足球</title><style>body{margin:0;min-height:100vh;display:grid;place-items:center;background:#081629;color:#e4efff;font:17px system-ui}main{padding:30px;text-align:center}button{padding:12px 24px;border:0;border-radius:6px;background:#ffcf25;font:inherit;cursor:pointer}p{max-width:32em;line-height:1.7}</style><main><h1>港湾杯足球</h1><p id="status">正在载入游戏…</p><button id="retry" hidden>重新尝试</button></main><script>(async function(page){
+    const base=new URL(page==='trailer.html'?'../':'./',location.href),key='rival-tide:release:last';
+    async function start(){
+      document.getElementById('retry').hidden=true;
+      let v;
+      try{const r=await fetch(new URL('version.json',base),{cache:'no-store'});if(!r.ok)throw Error();v=await r.json();
+        if(!/^\d+\.\d+\.\d+$/.test(v.version)||! /^[a-f0-9]{16}$/.test(v.build))throw Error();
+        try{localStorage.setItem(key,JSON.stringify(v));}catch{}
+      }catch{try{v=JSON.parse(localStorage.getItem(key));}catch{} }
+      if(!v||!/^\d+\.\d+\.\d+$/.test(v.version)||! /^[a-f0-9]{16}$/.test(v.build)){
+        document.getElementById('status').textContent='暂时无法取得游戏版本，请检查网络后重试。';document.getElementById('retry').hidden=false;return;
+      }
+      const u=new URL('releases/'+v.build+'/'+page,base),params=new URLSearchParams(location.search);
+      params.set('v',v.version);params.set('build',v.build);u.search=params.toString();u.hash=location.hash;location.replace(u);
+    }
+    document.getElementById('retry').onclick=start;await start();
+  })("trailer.html");</script></html>

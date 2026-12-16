@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 270">
+<defs>
+  <filter id="grain" x="0" y="0" width="100%" height="100%">
+    <feTurbulence baseFrequency=".26 .49" numOctaves="3" seed="23" type="fractalNoise"/>
+    <feColorMatrix type="saturate" values="0"/>
+    <feComponentTransfer><feFuncR type="linear" slope="14" intercept="-3.9"/><feFuncG type="linear" slope="14" intercept="-3.9"/><feFuncB type="linear" slope="14" intercept="-3.9"/></feComponentTransfer>
+  </filter>
+  <mask id="rough">
+    <path fill="white" d="M0 0h500v270H0z"/>
+    <path fill="white" filter="url(#grain)" d="M0 0h500v270H0z"/>
+    <path d="m12 107 125-15-48 9zm23-43 121-11-65 8zm192 115 227-21-104 6zM37 213l87-13-22 6zm299-111 103-15-67 13zM273 42l93-12-62 5zM40 168l130-18-64 11z" fill="black"/>
+  </mask>
+</defs>
+<g mask="url(#rough)">
+<g transform="translate(59 33) rotate(-4) skewX(-15)" fill-rule="evenodd">
+  <path fill="white" d="M0 0H90L102 12V66L83 79 105 119H61L44 82H39V119H0ZM39 28V57H59L64 52V28Z
+   M111 0H151V119H111Z M157 0H199L211 83H214L233 0H276L236 119H181Z
+   M293 0H351L372 119H332L330 100H301L295 119H253ZM309 74H328L324 29H321Z
+   M379 0H419V87H469L461 119H379Z" transform="scale(.921 .947)"/>
+  <g transform="translate(2 121) scale(1.025 .985)" fill="#ffcf23">
+    <path d="M0 0H104V32H72V119H31V32H0Z M111 0H152V119H111Z
+    M162 0H247L263 16V103L245 119H162ZM202 29V90H218L224 84V34L219 29Z
+    M272 0H367V30H311V45H353V72H311V89H368V119H272Z"/>
+    <path d="m375 0 62 0-15 6-41 6 57-4-33 5 16-1-47 12ZM374 33l53-8-24 7 26-2-55 13ZM375 56l41-7-32 9 9 1-18 6z"/>
+  </g>
+</g></g></svg>

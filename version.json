@@ -1,0 +1,116 @@
+{
+  "version": "3.1.0",
+  "build": "d800db803553efac",
+  "files": [
+    {
+      "name": ".nojekyll",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "cover.jpg",
+      "size": 389054,
+      "sha256": "c01da9b1be302eaf373407eb06b38674c462eb11765f4191ea0ef8b0964cc7c4"
+    },
+    {
+      "name": "index.html",
+      "size": 1794,
+      "sha256": "f7994cc071998cdcef71cdc486e674f6ad33b11eb6a4c770165cd23cab75c268"
+    },
+    {
+      "name": "manifest.webmanifest",
+      "size": 535,
+      "sha256": "dd73ce79c5ba21a63260f33a85e0144d8c9758b05a2d92f17c173c349f575443"
+    },
+    {
+      "name": "releases/d800db803553efac/game.css",
+      "size": 31565,
+      "sha256": "4afd9b0c0a25649157f8fc5266ad89050a282267831ff99978a83ece7d4b95e6"
+    },
+    {
+      "name": "releases/d800db803553efac/game.js",
+      "size": 855653,
+      "sha256": "0634b08b5eb23255934a61d99ec775ba4a8b8a1d81c56938600ca61c4a84fa2b"
+    },
+    {
+      "name": "releases/d800db803553efac/index.html",
+      "size": 5782,
+      "sha256": "cea7da1fcb88645d9f996d9b6939f190eb9db4833d47d878490150bb346dc736"
+    },
+    {
+      "name": "releases/d800db803553efac/media/0868d2540a79be7c.webp",
+      "size": 589936,
+      "sha256": "0868d2540a79be7cd7651898fa60a24d04a7ee0a7e40ad58ea4028b39a078c31"
+    },
+    {
+      "name": "releases/d800db803553efac/media/355f3af0d1ad1864.png",
+      "size": 16019,
+      "sha256": "355f3af0d1ad18648e8dbb557deedcbdaafd7eec1e7fa1b38ac16503196ff63a"
+    },
+    {
+      "name": "releases/d800db803553efac/media/5158d63917409758.svg",
+      "size": 648,
+      "sha256": "5158d639174097584424c313d56fa5e6816e7ba8c4c31a0607db57cae72c3d0c"
+    },
+    {
+      "name": "releases/d800db803553efac/media/57c9c7847a837f8a.png",
+      "size": 7568,
+      "sha256": "57c9c7847a837f8a065335c4e56eb3040da08daa9555f6b4692ff47eb1c949b4"
+    },
+    {
+      "name": "releases/d800db803553efac/media/92be2b13e1fcd35a.png",
+      "size": 6866,
+      "sha256": "92be2b13e1fcd35a23125d87fd426cae91b032af1dd3abf3181fe4cca0cd8347"
+    },
+    {
+      "name": "releases/d800db803553efac/media/c1af0a8774657821.svg",
+      "size": 351,
+      "sha256": "c1af0a8774657821d4431da639ca1a613c3a2fe1d3cec0081bd792ac2ec27647"
+    },
+    {
+      "name": "releases/d800db803553efac/media/ca54a16775ed5524.svg",
+      "size": 702,
+      "sha256": "ca54a16775ed5524e24d49ccdd452519a4aa798f9e60cac1f2e77ed4ceb94285"
+    },
+    {
+      "name": "releases/d800db803553efac/media/e6af00260a03b6c9.jpg",
+      "size": 734328,
+      "sha256": "e6af00260a03b6c99d410a4b508edda86b81b53f577c6d920f77ad0e3a7e0eb2"
+    },
+    {
+      "name": "releases/d800db803553efac/media/e7f70cc9ce442cf1.svg",
+      "size": 1601,
+      "sha256": "e7f70cc9ce442cf17b234d4f321d0493c740cad8f64a3450be4c2130cf18bc4e"
+    },
+    {
+      "name": "releases/d800db803553efac/media/fed0deac205caef1.mp4",
+      "size": 91084112,
+      "sha256": "fed0deac205caef19191f79e56fa3cc1a1e1a5788a6f4bb750e4afc40db493b1"
+    },
+    {
+      "name": "releases/d800db803553efac/release.js",
+      "size": 1697,
+      "sha256": "467c07432563c02f1080cd27913193c888424c294fd102e3b34cc277f70a1aeb"
+    },
+    {
+      "name": "releases/d800db803553efac/THIRD_PARTY.txt",
+      "size": 1081,
+      "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601"
+    },
+    {
+      "name": "releases/d800db803553efac/trailer.html",
+      "size": 1575,
+      "sha256": "863868015064126fc62b463c6d3e002dcc0cf3ad00281b6a4299ab45f13a5f9d"
+    },
+    {
+      "name": "sw.js",
+      "size": 1846,
+      "sha256": "f13a3ab69a23201236bcd606b259e8ed59bc06286a8c8d96c76a2c1725980b0b"
+    },
+    {
+      "name": "trailer/index.html",
+      "size": 1796,
+      "sha256": "7709a9e375eda88a7d99ef04c7bba7b88cfa7643e0dbadcbbfa491596059b0c8"
+    }
+  ]
+}

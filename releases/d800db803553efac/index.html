@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#081629">
+  <title>RIVAL TIDE · 港湾杯足球</title>
+  <link rel="icon" href="media/c1af0a8774657821.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="media/92be2b13e1fcd35a.png">
+  <link rel="preload" as="image" href="media/0868d2540a79be7c.webp">
+  <link rel="stylesheet" href="game.css">
+<script defer src="release.js"></script><script defer src="game.js"></script></head>
+<body>
+  <main id="app">
+    <section id="lobby" aria-label="港湾杯主菜单">
+      <div class="art"></div>
+      <header class="top">
+        <div class="brand"><i data-icon="cup"></i><strong>港湾杯</strong><span>HARBOR CUP</span></div>
+        <div class="utilities">
+          <button data-cmd="guide" aria-label="操作指南"><i data-icon="pad"></i><span>操作指南</span></button>
+          <button data-cmd="mute" aria-label="音效" title="音效 M"><i data-icon="sound"></i></button>
+          <button data-cmd="full" aria-label="全屏" title="全屏 F"><i data-icon="full"></i></button>
+        </div>
+      </header>
+      <section class="hero">
+        <h1><img src="media/e7f70cc9ce442cf1.svg" alt="RIVAL TIDE"></h1>
+        <button class="versus" id="matchup" data-cmd="choose" aria-label="选择球队">
+          <span><i data-icon="squad"></i>选择球队<i data-icon="right"></i></span>
+          <em>VS</em><span>电脑随机<i data-icon="pad"></i></span>
+        </button>
+        <nav class="menu">
+          <button class="start" data-cmd="start"><i data-icon="ball"></i><span>开始比赛</span><i data-icon="fast"></i></button>
+          <div class="pair">
+            <button data-cmd="squad"><i data-icon="squad"></i>球队阵容</button>
+            <button data-cmd="settings"><i data-icon="tune"></i>比赛设置</button>
+          </div>
+        </nav>
+      </section>
+      <footer class="bottom">
+        <button data-cmd="practice"><i data-icon="target"></i>训练场<i data-icon="right"></i></button>
+        <div class="info" id="summary"></div>
+      </footer>
+    </section>
+
+    <section id="field" hidden aria-label="比赛球场">
+      <canvas id="stadium" aria-hidden="true"></canvas>
+      <canvas id="scene" aria-label="足球比赛"></canvas>
+      <div id="hud">
+        <div class="scores">
+          <div id="score"></div>
+          <div class="period"><span id="half"></span><b id="timer"></b><span id="direction"></span></div>
+        </div>
+        <div class="utilities">
+          <button data-cmd="drill" id="drill" title="训练位置 T">弧顶</button>
+          <button data-cmd="vision" id="vision" aria-label="战术视野" title="战术视野 G"><i data-icon="eye"></i></button>
+          <button data-cmd="tactic" id="tactic" title="战术 T">均衡</button>
+          <button data-cmd="showPad" id="showPad" aria-label="切换触屏按键" title="切换触屏按键"><i data-icon="pad"></i></button>
+          <button data-cmd="camera" title="切换镜头 C" aria-label="切换镜头"><i data-icon="camera"></i></button>
+          <button data-cmd="full" aria-label="全屏"><i data-icon="full"></i></button>
+          <button data-cmd="pause" aria-label="暂停" title="暂停 Esc"><i data-icon="pause"></i></button>
+        </div>
+        <canvas id="radar" width="360" height="232" aria-label="战术雷达"></canvas>
+        <div class="hint" id="hint"></div>
+        <div id="playerInfo" hidden></div>
+        <div id="keyHelp" hidden></div>
+        <div id="pad">
+          <div id="cancelZone" hidden>取消</div>
+          <div id="stickZone"></div>
+          <div id="stick" aria-label="移动摇杆"><b></b><span></span></div>
+          <div id="padKeys">
+            <button data-key="through" tabindex="-1">直塞</button>
+            <button data-key="shoot" tabindex="-1">射门</button>
+            <button data-key="pass" tabindex="-1">传球</button>
+            <button data-key="dash" tabindex="-1">冲刺</button>
+            <button data-key="lob" tabindex="-1">挑传</button>
+            <button data-key="skill" tabindex="-1">过人</button>
+            <div id="gesture" hidden></div>
+          </div>
+        </div>
+      </div>
+      <div id="replay" hidden>
+        <strong><i data-icon="camera"></i>精彩回放</strong>
+        <button data-cmd="skip">跳过 <i data-icon="fast"></i></button>
+        <section id="transport">
+          <button data-cmd="freeze" aria-label="播放或暂停回放"><i data-icon="pause"></i></button>
+          <input id="seek" type="range" min="0" max="1000" step="1" value="0" aria-label="回放进度">
+          <button data-cmd="speed">0.75×</button>
+          <button data-cmd="angle">侧线</button>
+        </section>
+      </div>
+      <div id="celebrate" hidden><em>GOAL!</em><strong></strong></div>
+    </section>
+
+    <div id="overlay" hidden>
+      <section id="panel" role="dialog" aria-modal="true" aria-labelledby="title"></section>
+    </div>
+    <section id="editor" role="dialog" aria-modal="true" aria-label="触控布局" hidden>
+      <header>
+        <button data-cmd="discard">取消</button>
+        <strong>拖动摇杆或按键组调整位置</strong>
+        <button data-cmd="resetLayout">重置</button>
+        <button class="primary" data-cmd="saveLayout">保存</button>
+      </header>
+      <section id="sizing">
+        <button data-cmd="smaller" aria-label="缩小">−</button>
+        <span id="editSize"></span>
+        <button data-cmd="larger" aria-label="放大">+</button>
+      </section>
+    </section>
+    <div id="toast" role="status" hidden></div>
+  </main>
+</body>
+</html>
